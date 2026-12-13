@@ -31,6 +31,10 @@ As tecnologias serão definidas durante o desenvolvimento do projeto. Este repos
 
 🚧 Em fase inicial — planejamento e desenvolvimento.
 
+## Créditos
+
+Desenvolvido por JB Developer (Jocianne Albuquerque Santos), Teresina, PI.
+
 ---
 
 <sub>"Estas palavras que hoje te ordeno estarão no teu coração; tu as inculcarás a teus filhos, e delas falarás sentado em tua casa, e andando pelo caminho, e ao deitar-te, e ao levantar-te." — Deuteronômio 6:6-7</sub>
